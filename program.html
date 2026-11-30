@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261013-2">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261130-1">
     <script src="assets/js/main.js" defer></script>
   </head>
   <body>
@@ -42,65 +42,105 @@
       <section class="content-section"><div class="container">
         <section class="full-program-day" aria-labelledby="january-18-program-title">
           <h2 id="january-18-program-title">January 18, Monday</h2>
-          <div class="full-program-table-wrap"><table class="full-program-table"><thead><tr><th scope="col">Time</th><th scope="col">Activity</th></tr></thead><tbody>
-            <tr class="program-social"><td><time datetime="17:00">5:00 PM</time></td><td>Lab tour</td></tr>
-          </tbody></table></div>
+          <div class="full-program-table-wrap" tabindex="0" role="region" aria-labelledby="january-18-program-title">
+            <table class="full-program-table full-program-table--talks">
+              <colgroup>
+                <col class="program-time-column">
+                <col class="program-speaker-column">
+                <col class="program-title-column">
+              </colgroup>
+              <thead><tr><th scope="col">Time</th><th scope="colgroup" colspan="2">Activity</th></tr></thead>
+              <tbody>
+                <tr class="program-social"><td><time datetime="17:00">17:00</time></td><td colspan="2">Lab tour</td></tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section class="full-program-day" aria-labelledby="january-19-program-title">
           <h2 id="january-19-program-title">January 19, Tuesday</h2>
-          <div class="full-program-table-wrap"><table class="full-program-table"><thead><tr><th scope="col">Time</th><th scope="col">Activity</th></tr></thead><tbody>
-            <tr><td><time datetime="09:00">9:00 AM</time></td><td>Opening</td></tr>
-            <tr><td><time datetime="09:10">9:10 AM</time></td><td>Plenary Lecture</td></tr>
-            <tr><td><time datetime="09:40">9:40 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="10:00">10:00 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="10:20">10:20 AM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-break"><td><time datetime="10:40">10:40 AM</time></td><td>Coffee Break</td></tr>
-            <tr><td><time datetime="11:00">11:00 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="11:20">11:20 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="11:40">11:40 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="12:00">12:00 PM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-break"><td><time datetime="12:20">12:20 PM</time></td><td>Lunch</td></tr>
-            <tr><td><time datetime="13:40">1:40 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:00">2:00 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:20">2:20 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:40">2:40 PM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-social"><td><time datetime="15:10">3:10 PM</time></td><td>Elevator Pitch</td></tr>
-            <tr class="program-social"><td><time datetime="16:00">4:00 PM</time></td><td>Poster session + Coffee</td></tr>
-            <tr class="program-social"><td><time datetime="17:00">5:00 PM</time></td><td>Panel discussion</td></tr>
-            <tr class="program-social"><td><time datetime="18:00">6:00 PM</time></td><td>Photo</td></tr>
-            <tr class="program-social"><td><time datetime="18:30">6:30 PM</time></td><td>Reception</td></tr>
-          </tbody></table></div>
+          <div class="full-program-table-wrap" tabindex="0" role="region" aria-labelledby="january-19-program-title">
+            <table class="full-program-table full-program-table--talks">
+              <colgroup>
+                <col class="program-time-column">
+                <col class="program-speaker-column">
+                <col class="program-title-column">
+              </colgroup>
+              <thead><tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th></tr></thead>
+              <tbody>
+                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Opening</td></tr>
+                <tr class="program-plenary"><td><time datetime="09:10">09:10</time><span class="program-talk-type">Plenary lecture</span></td><td>Mansoo Choi<span class="program-affiliation">Seoul National University</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="09:40">09:40</time></td><td>Ronggui Yang<span class="program-affiliation">Peking University</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="10:00">10:00</time></td><td>Yee Kan Koh<span class="program-affiliation">National University of Singapore</span></td><td>Thermal conductivity mapping: twisted graphene, AgSbTe2-based thermoelectric materials and graphite electrodes</td></tr>
+                <tr class="program-invited"><td><time datetime="10:20">10:20</time></td><td>Masahiro Nomura<span class="program-affiliation">The University of Tokyo</span></td><td>Heat transfer engineering in designed graphite</td></tr>
+                <tr class="program-break"><td><time datetime="10:40">10:40</time></td><td colspan="2">Coffee break</td></tr>
+                <tr class="program-invited"><td><time datetime="11:00">11:00</time></td><td>Seung Hwan Ko<span class="program-affiliation">Seoul National University</span></td><td>Next Generation Radiative Cooling: Transparency, Dynamic Tunability and Multifunctionality</td></tr>
+                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Wei Li<span class="program-affiliation">CIOMP, Chinese Academy of Sciences</span></td><td>Directional Thermal Radiation</td></tr>
+                <tr class="program-invited"><td><time datetime="11:40">11:40</time></td><td>Hosei Nagano<span class="program-affiliation">Nagoya University</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="12:00">12:00</time></td><td>Po-Chun Hsu<span class="program-affiliation">University of Chicago</span></td><td>Multispectral thermoregulation via reversible metal electrodeposition</td></tr>
+                <tr class="program-break"><td><time datetime="12:20">12:20</time></td><td colspan="2">Lunch</td></tr>
+                <tr class="program-invited"><td><time datetime="13:40">13:40</time></td><td>Baowen Li<span class="program-affiliation">Southern University of Science and Technology</span></td><td>Non-reciprocal heat transfer: from atomic modeling to practical applications</td></tr>
+                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Jaekwang Lee<span class="program-affiliation">Pusan National University</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="14:20">14:20</time></td><td>Hua Bao<span class="program-affiliation">Shanghai Jiao Tong University</span></td><td>Nanoscale Thermal Transport in Advanced Semiconductor Devices and Interconnects</td></tr>
+                <tr class="program-invited"><td><time datetime="14:40">14:40</time></td><td>Sangyeop Lee<span class="program-affiliation">University of Pittsburgh</span></td><td>Quantum-inspired solution of the Peierls-Boltzmann transport equation</td></tr>
+                <tr class="program-social"><td><time datetime="15:10">15:10</time></td><td colspan="2">Elevator Pitch</td></tr>
+                <tr class="program-social"><td><time datetime="16:00">16:00</time></td><td colspan="2">Poster session + Coffee</td></tr>
+                <tr class="program-social"><td><time datetime="17:00">17:00</time></td><td colspan="2">Panel discussion</td></tr>
+                <tr class="program-social"><td><time datetime="18:00">18:00</time></td><td colspan="2">Photo</td></tr>
+                <tr class="program-social"><td><time datetime="18:30">18:30</time></td><td colspan="2">Reception</td></tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section class="full-program-day" aria-labelledby="january-20-program-title">
           <h2 id="january-20-program-title">January 20, Wednesday</h2>
-          <div class="full-program-table-wrap"><table class="full-program-table"><thead><tr><th scope="col">Time</th><th scope="col">Activity</th></tr></thead><tbody>
-            <tr><td><time datetime="09:00">9:00 AM</time></td><td>Gathering</td></tr>
-            <tr><td><time datetime="09:10">9:10 AM</time></td><td>Plenary Lecture</td></tr>
-            <tr><td><time datetime="09:40">9:40 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="10:00">10:00 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="10:20">10:20 AM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-break"><td><time datetime="10:40">10:40 AM</time></td><td>Coffee Break</td></tr>
-            <tr><td><time datetime="11:00">11:00 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="11:20">11:20 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="11:40">11:40 AM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="12:00">12:00 PM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-break"><td><time datetime="12:10">12:10 PM</time></td><td>Lunch</td></tr>
-            <tr><td><time datetime="13:40">1:40 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:00">2:00 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:20">2:20 PM</time></td><td>Invited Talk</td></tr>
-            <tr><td><time datetime="14:40">2:40 PM</time></td><td>Invited Talk</td></tr>
-            <tr class="program-social"><td><time datetime="15:30">3:30 PM</time></td><td>Excursion</td></tr>
-            <tr class="program-social"><td><time datetime="18:30">6:30 PM</time></td><td>Banquet</td></tr>
-          </tbody></table></div>
+          <div class="full-program-table-wrap" tabindex="0" role="region" aria-labelledby="january-20-program-title">
+            <table class="full-program-table full-program-table--talks">
+              <colgroup>
+                <col class="program-time-column">
+                <col class="program-speaker-column">
+                <col class="program-title-column">
+              </colgroup>
+              <thead><tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th></tr></thead>
+              <tbody>
+                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Gathering</td></tr>
+                <tr class="program-plenary"><td><time datetime="09:10">09:10</time><span class="program-talk-type">Plenary lecture</span></td><td>Costas P. Grigoropoulos<span class="program-affiliation">University of California, Berkeley</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="09:40">09:40</time></td><td>Junichiro Shiomi<span class="program-affiliation">The University of Tokyo</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="10:00">10:00</time></td><td>Bong Jae Lee<span class="program-affiliation">KAIST</span></td><td>Near-Field and Zero-Gap Routes to High-Power-Density Thermophotovoltaics</td></tr>
+                <tr class="program-invited"><td><time datetime="10:20">10:20</time></td><td>Sunmi Shin<span class="program-affiliation">National University of Singapore</span></td><td>Interpreting Surface Phonon-Polaritonic Heat Transport Beyond Classical Definitions</td></tr>
+                <tr class="program-break"><td><time datetime="10:40">10:40</time></td><td colspan="2">Coffee break</td></tr>
+                <tr class="program-invited"><td><time datetime="11:00">11:00</time></td><td>Koji Takahashi<span class="program-affiliation">Kyushu University</span></td><td>Three Phase Contact Line on Nanoscale Surface Roughness: Insights from a Novel Experimental Technique</td></tr>
+                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Junsuk Rho<span class="program-affiliation">POSTECH</span></td><td>All-day passive radiative cooling from advanced nanophotonic design to practical applications</td></tr>
+                <tr class="program-invited"><td><time datetime="11:40">11:40</time></td><td>Tadaaki Nagao<span class="program-affiliation">National Institute for Materials Science</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="12:00">12:00</time></td><td>Seong Hyuk Lee<span class="program-affiliation">Chung-Ang University</span></td><td>The Time-Invariant Nature of Ultrathin Liquid Films: Insights into Small-Scale Interfacial Evaporation</td></tr>
+                <tr class="program-break"><td><time datetime="12:20">12:20</time></td><td colspan="2">Lunch</td></tr>
+                <tr class="program-invited"><td><time datetime="13:40">13:40</time></td><td>Qiye Zheng<span class="program-affiliation">The Hong Kong University of Science and Technology</span></td><td>Sublattice Distortion Controls Electron–Phonon and Anharmonic Thermal Transport in Low-Dimensional Semiconductors</td></tr>
+                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Ruoyu Dong<span class="program-affiliation">Beihang University</span></td><td>Decoding the Orientation Dynamics of Nanofillers in Polymer Networks for Tailoring Composite Thermal Conductivity</td></tr>
+                <tr class="program-invited"><td><time datetime="14:20">14:20</time></td><td>Navaneetha K. Ravichandran<span class="program-affiliation">Indian Institute of Science</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="14:40">14:40</time></td><td>Jae Hun Seol<span class="program-affiliation">Gwangju Institute of Science and Technology</span></td><td>Thickness-Dependent Phonon Hydrodynamics in Graphite</td></tr>
+                <tr class="program-social"><td><time datetime="15:30">15:30</time></td><td colspan="2">Excursion</td></tr>
+                <tr class="program-social"><td><time datetime="18:30">18:30</time></td><td colspan="2">Banquet</td></tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section class="full-program-day" aria-labelledby="january-21-program-title">
           <h2 id="january-21-program-title">January 21, Thursday</h2>
-          <div class="full-program-table-wrap"><table class="full-program-table"><thead><tr><th scope="col">Time</th><th scope="col">Activity</th></tr></thead><tbody>
-            <tr><td><time datetime="09:00">9:00 AM</time></td><td>Discussion</td></tr>
-          </tbody></table></div>
+          <div class="full-program-table-wrap" tabindex="0" role="region" aria-labelledby="january-21-program-title">
+            <table class="full-program-table full-program-table--talks">
+              <colgroup>
+                <col class="program-time-column">
+                <col class="program-speaker-column">
+                <col class="program-title-column">
+              </colgroup>
+              <thead><tr><th scope="col">Time</th><th scope="colgroup" colspan="2">Activity</th></tr></thead>
+              <tbody>
+                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Panel discussion</td></tr>
+              </tbody>
+            </table>
+          </div>
         </section>
       </div></section>
     </main>
