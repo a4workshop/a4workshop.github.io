@@ -8,8 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261013-3">
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261230-1">
+    <script src="assets/js/main.js?v=20261230-1" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -17,13 +17,13 @@
         <a class="brand" href="index.html" aria-label="A4 Workshop home">A4 Workshop</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
         <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
-          <a href="https://a4workshop2027.org/2027/" target="_blank" rel="noopener noreferrer">Home</a>
-          <a href="index.html">About</a>
+          <a href="index.html">Home</a>
           <div class="nav-group">
-            <a class="program-link" href="program-at-a-glance.html">Program</a>
+            <a class="program-link" href="program.html">Program</a>
             <div id="program-submenu" class="program-submenu">
-              <a href="program-at-a-glance.html">Program at a Glance</a>
               <a href="program.html">Full Program</a>
+              <a href="poster-session.html">Poster Session</a>
+              <a href="program-at-a-glance.html">Program at a Glance</a>
             </div>
           </div>
           <a href="speakers.html">Speakers</a>
@@ -33,22 +33,70 @@
     </header>
     <main>
       <section class="page-hero"><div class="container"><h1>Travel</h1></div></section>
-      <section class="anchor-navigation" aria-label="Travel sections"><div class="container"><a href="#accommodation">Accommodation</a><a href="#transportation">Transportation</a><a href="#venue">Venue</a><a href="#excursion">Excursion</a></div></section>
+      <nav class="anchor-navigation travel-links" aria-label="Travel sections">
+        <div class="container">
+          <a href="#map">Map</a>
+          <a href="#venue">Venue</a>
+          <a href="#transportation">Transportation</a>
+          <a href="#accommodation">Accommodation</a>
+          <a href="#excursion">Excursion</a>
+        </div>
+      </nav>
       <section class="content-section"><div class="container travel-layout">
+        <section id="map" class="travel-section" aria-labelledby="map-title">
+          <div class="travel-section-heading"><h2 id="map-title">Map</h2></div>
+          <a class="venue-map" href="assets/images/snu-venue-map.png" target="_blank" rel="noopener noreferrer">
+            <img src="assets/images/snu-venue-map.png" width="2838" height="1760" alt="Gwanak 02-1 bus route from Nakseongdae Station via Hoam Faculty House and the walk from the Engineering Building 2 stop to SNU Building 301.">
+            <span>View full-size map</span>
+          </a>
+        </section>
+        <section id="venue" class="travel-section" aria-labelledby="venue-title">
+          <div class="travel-section-heading"><h2 id="venue-title">Venue</h2></div>
+          <div class="travel-panel venue-panel">
+            <div>
+              <h3>SNU Building 301, Room 118</h3>
+              <p>Seoul National University, Gwanak Campus</p>
+            </div>
+            <a href="https://maps.app.goo.gl/phfLM8KfJ84HLNgj7" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
+          </div>
+        </section>
+        <section id="transportation" class="travel-section" aria-labelledby="transportation-title">
+          <div class="travel-section-heading"><h2 id="transportation-title">Transportation</h2></div>
+          <div class="travel-panel travel-routes">
+            <div>
+              <h3>From Nakseongdae Station <span>(Subway Line 2, Exit 4)</span></h3>
+              <p>Take Village Bus <strong>Gwanak 02-1</strong> to Engineering Building 2 (<span lang="ko">제2공학관</span>).</p>
+              <p class="route-timing">About 20 min · Every 5 min</p>
+            </div>
+            <div>
+              <h3>From Incheon International Airport</h3>
+              <p>Take Airport Limousine Bus <strong>No. 6017</strong> to Hoam Faculty House.</p>
+              <p class="route-timing">About 100 min · Every 25–40 min</p>
+            </div>
+            <div>
+              <h3>From Hoam Faculty House</h3>
+              <p>Take Village Bus <strong>Gwanak 02-1</strong> to Engineering Building 2 (<span lang="ko">제2공학관</span>).</p>
+              <p class="route-timing">About 12 min · Every 5 min</p>
+            </div>
+          </div>
+        </section>
         <section id="accommodation" class="travel-section">
           <div class="travel-section-heading"><h2>Accommodation</h2></div>
           <div class="travel-panel">
-            <h2>Hoam Faculty House, Seoul National University (recommended)</h2>
+            <h3>Hoam Faculty House, Seoul National University (recommended)</h3>
             <ul>
               <li><strong>Address:</strong> Building 125, 1 Gwanak-ro, Gwanak-gu, Seoul, Republic of Korea <a href="https://maps.app.goo.gl/s8Qm3D7mYEPQbKzE9" target="_blank" rel="noopener noreferrer">[map]</a></li>
               <li><strong>Website:</strong> <a href="https://snuhoam.co.kr/stay/" target="_blank" rel="noopener noreferrer">https://snuhoam.co.kr/stay/</a></li>
-              <li><strong>Access to the venue:</strong> Approximately 15 minutes by local village bus</li>
+              <li><strong>Access to the venue:</strong> About 12 minutes by Village Bus Gwanak 02-1</li>
               <li><strong>Room types:</strong> Standard Double and Deluxe Double (single occupancy); Standard Twin and Triple (double occupancy)</li>
+            </ul>
+            <h3>Getting to Hoam Faculty House</h3>
+            <ul>
+              <li>From <strong>Incheon International Airport</strong>, take Airport Limousine Bus No. 6017 (about 100 min, every 25–40 min).</li>
+              <li>From <strong>Nakseongdae Station</strong> (Subway Line 2, Exit 4), take Village Bus Gwanak 02-1 (about 10 min, every 5 min).</li>
             </ul>
           </div>
         </section>
-        <section id="transportation" class="travel-section"><div class="travel-section-heading"><h2>Transportation</h2></div><div class="travel-panel"><h3>[TBA — Arrival and departure information]</h3><p>[TBA — Airport, railway station, local transit, and transfer information will be added here.]</p></div></section>
-        <section id="venue" class="travel-section"><div class="travel-section-heading"><h2>Venue</h2></div><div class="travel-panel"><h3>[TBA — Workshop venue]</h3><p>[TBA — Venue address, map, accessibility information, and getting-around guidance will be added here.]</p></div></section>
         <section id="excursion" class="travel-section" aria-labelledby="excursion-title">
           <div class="travel-section-heading"><h2 id="excursion-title">Excursion</h2></div>
           <div class="travel-panel">
@@ -59,9 +107,9 @@
             </figure>
             <p>NANTA is a Korean non-verbal performance that combines traditional samulnori rhythms with comedy in a lively kitchen setting. Performers turn knives, cutting boards, and other kitchen utensils into percussion instruments as a team of cooks races to prepare a wedding banquet.</p>
             <ul>
-              <li><strong>Date and time:</strong> <time datetime="2027-01-21T17:00:00+09:00">January 21 (Thu) 5:00 PM (KST)</time></li>
+              <li><strong>Date and time:</strong> <time datetime="2027-01-20T17:00:00+09:00">January 20 (Wed) 5:00 PM (KST)</time></li>
               <li><strong>Place:</strong> Myeongdong Nanta Theater <a href="https://www.nanta.co.kr:452/en/show/detail.php?id=1" target="_blank" rel="noopener noreferrer">[show information]</a></li>
-              <li><strong>Transportation:</strong> Group bus from SNU campus (TBA)</li>
+              <li><strong>Transportation:</strong> Group bus from SNU campus</li>
             </ul>
           </div>
         </section>

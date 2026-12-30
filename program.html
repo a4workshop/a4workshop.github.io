@@ -8,8 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261130-1">
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261230-3">
+    <script src="assets/js/main.js?v=20261230-2" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -17,13 +17,13 @@
         <a class="brand" href="index.html" aria-label="A4 Workshop home">A4 Workshop</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
         <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
-          <a href="https://a4workshop2027.org/2027/" target="_blank" rel="noopener noreferrer">Home</a>
-          <a href="index.html">About</a>
+          <a href="index.html">Home</a>
           <div class="nav-group active">
-            <a class="program-link" href="program-at-a-glance.html">Program</a>
+            <a class="program-link" href="program.html">Program</a>
             <div id="program-submenu" class="program-submenu">
-              <a href="program-at-a-glance.html">Program at a Glance</a>
               <a class="active" aria-current="page" href="program.html">Full Program</a>
+              <a href="poster-session.html">Poster Session</a>
+              <a href="program-at-a-glance.html">Program at a Glance</a>
             </div>
           </div>
           <a href="speakers.html">Speakers</a>
@@ -33,15 +33,32 @@
     </header>
     <main>
       <section class="page-hero"><div class="container"><h1>Full Program</h1></div></section>
-      <nav class="anchor-navigation" aria-label="Program pages">
+      <nav class="anchor-navigation program-pages" aria-label="Program pages">
         <div class="container">
-          <a href="program-at-a-glance.html">Program at a Glance</a>
           <a aria-current="page" href="program.html">Full Program</a>
+          <a href="poster-session.html">Poster Session</a>
+          <a href="program-at-a-glance.html">Program at a Glance</a>
         </div>
       </nav>
       <section class="content-section"><div class="container">
         <section class="full-program-day" aria-labelledby="january-18-program-title">
-          <h2 id="january-18-program-title">January 18, Monday</h2>
+          <div class="program-toolbar">
+            <h2 id="january-18-program-title">January 18, Monday</h2>
+            <div class="book-downloads">
+              <a class="book-download program-book-download" href="assets/pdf/A4_Workshop_Program_Book_2027.pdf" download="A4_Workshop_Program_Book_2027.pdf">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+                </svg>
+                Program Book Download
+              </a>
+              <a class="book-download abstract-book-download" href="assets/pdf/A4_Workshop_Abstract_Book_2027.pdf" download="A4_Workshop_Abstract_Book_2027.pdf">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+                </svg>
+                Abstract Book Download
+              </a>
+            </div>
+          </div>
           <div class="full-program-table-wrap" tabindex="0" role="region" aria-labelledby="january-18-program-title">
             <table class="full-program-table full-program-table--talks">
               <colgroup>
@@ -68,26 +85,31 @@
               </colgroup>
               <thead><tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th></tr></thead>
               <tbody>
-                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Opening</td></tr>
+                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td>Seung Hwan Ko<span class="program-affiliation">Seoul National University</span></td><td>Opening</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Jae Hun Seol <span class="chair-affiliation">(Gwangju Institute of Science and Technology)</span></td></tr>
                 <tr class="program-plenary"><td><time datetime="09:10">09:10</time><span class="program-talk-type">Plenary lecture</span></td><td>Mansoo Choi<span class="program-affiliation">Seoul National University</span></td><td>Aerosol Nanoprinting</td></tr>
                 <tr class="program-invited"><td><time datetime="09:40">09:40</time></td><td>Ronggui Yang<span class="program-affiliation">Peking University</span></td><td>Thermo-FEW: Thermal Functional Materials for Food, Energy and Water</td></tr>
-                <tr class="program-invited"><td><time datetime="10:00">10:00</time></td><td>Yee Kan Koh<span class="program-affiliation">National University of Singapore</span></td><td>Thermal conductivity mapping: twisted graphene, AgSbTe2-based thermoelectric materials and graphite electrodes</td></tr>
-                <tr class="program-invited"><td><time datetime="10:20">10:20</time></td><td>Masahiro Nomura<span class="program-affiliation">The University of Tokyo</span></td><td>Heat transfer engineering in designed graphite</td></tr>
-                <tr class="program-break"><td><time datetime="10:40">10:40</time></td><td colspan="2">Coffee break</td></tr>
-                <tr class="program-invited"><td><time datetime="11:00">11:00</time></td><td>Seung Hwan Ko<span class="program-affiliation">Seoul National University</span></td><td>Next Generation Radiative Cooling: Transparency, Dynamic Tunability and Multifunctionality</td></tr>
-                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Wei Li<span class="program-affiliation">CIOMP, Chinese Academy of Sciences</span></td><td>Directional Thermal Radiation</td></tr>
+                <tr class="program-invited"><td><time datetime="10:00">10:00</time></td><td>Junichiro Shiomi<span class="program-affiliation">The University of Tokyo</span></td><td>AI-Driven Discovery of Thermal Management Materials</td></tr>
+                <tr class="program-break"><td><time datetime="10:20">10:20</time></td><td colspan="2">Coffee break</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Yaerim Lee <span class="chair-affiliation">(The University of Tokyo)</span></td></tr>
+                <tr class="program-invited"><td><time datetime="10:40">10:40</time></td><td>Seung Hwan Ko<span class="program-affiliation">Seoul National University</span></td><td>Active Thermal Control by Bi-directional Soft Thermo-Electric Devices and Applications</td></tr>
+                <tr class="program-invited"><td><time datetime="11:00">11:00</time></td><td>Wei Li<span class="program-affiliation">CIOMP, Chinese Academy of Sciences</span></td><td>Directional Thermal Radiation</td></tr>
+                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Junsuk Rho<span class="program-affiliation">POSTECH</span></td><td>All-day passive radiative cooling from advanced nanophotonic design to practical applications</td></tr>
                 <tr class="program-invited"><td><time datetime="11:40">11:40</time></td><td>Hosei Nagano<span class="program-affiliation">Nagoya University</span></td><td>Advances in Thermal Management: From Thermal Property Characterization to High-Performance Heat Transport</td></tr>
-                <tr class="program-invited"><td><time datetime="12:00">12:00</time></td><td>Po-Chun Hsu<span class="program-affiliation">University of Chicago</span></td><td>Multispectral thermoregulation via reversible metal electrodeposition</td></tr>
-                <tr class="program-break"><td><time datetime="12:20">12:20</time></td><td colspan="2">Lunch</td></tr>
-                <tr class="program-invited"><td><time datetime="13:40">13:40</time></td><td>Baowen Li<span class="program-affiliation">Southern University of Science and Technology</span></td><td>Non-reciprocal heat transfer: from atomic modeling to practical applications</td></tr>
-                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Jaekwang Lee<span class="program-affiliation">Pusan National University</span></td><td>Controlling Quantum Phononic States through Anharmonicity</td></tr>
-                <tr class="program-invited"><td><time datetime="14:20">14:20</time></td><td>Hua Bao<span class="program-affiliation">Shanghai Jiao Tong University</span></td><td>Nanoscale Thermal Transport in Advanced Semiconductor Devices and Interconnects</td></tr>
-                <tr class="program-invited"><td><time datetime="14:40">14:40</time></td><td>Sangyeop Lee<span class="program-affiliation">University of Pittsburgh</span></td><td>Quantum-inspired solution of the Peierls-Boltzmann transport equation</td></tr>
-                <tr class="program-social"><td><time datetime="15:10">15:10</time></td><td colspan="2">Elevator Pitch</td></tr>
-                <tr class="program-social"><td><time datetime="16:00">16:00</time></td><td colspan="2">Poster session + Coffee</td></tr>
-                <tr class="program-social"><td><time datetime="17:00">17:00</time></td><td colspan="2">Panel discussion</td></tr>
+                <tr class="program-break"><td><time datetime="12:00">12:00</time></td><td colspan="2">Lunch (lunch box)</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Shenghong Ju <span class="chair-affiliation">(Tsinghua University)</span></td></tr>
+                <tr class="program-invited"><td><time datetime="13:20">13:20</time></td><td>Baowen Li<span class="program-affiliation">Southern University of Science and Technology</span></td><td>Non-reciprocal heat transfer: from atomic modeling to practical applications</td></tr>
+                <tr class="program-invited"><td><time datetime="13:40">13:40</time></td><td>Jaekwang Lee<span class="program-affiliation">Pusan National University</span></td><td>Controlling Quantum Phononic States through Anharmonicity</td></tr>
+                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Hua Bao<span class="program-affiliation">Shanghai Jiao Tong University</span></td><td>Nanoscale Thermal Transport in Advanced Semiconductor Devices and Interconnects</td></tr>
+                <tr class="program-invited"><td><time datetime="14:20">14:20</time></td><td>Sangyeop Lee<span class="program-affiliation">University of Pittsburgh</span></td><td>Quantum-inspired solution of the Peierls-Boltzmann transport equation</td></tr>
+                <tr class="program-social"><td><time datetime="14:50">14:50</time></td><td colspan="2">Elevator Pitch</td></tr>
+                <tr class="program-social"><td><time datetime="16:00">16:00</time></td><td colspan="2"><a class="poster-session-link" href="poster-session.html">Poster session</a> + Coffee</td></tr>
+                <tr class="program-social"><td><time datetime="17:00">17:00</time></td><td colspan="2">Panel discussion
+                  <span class="panel-credit"><strong>Moderator:</strong> Dong-Wook Oh</span>
+                  <span class="panel-credit"><strong>Panelists:</strong> <span>Mansoo Choi</span>, <span>Costas P. Grigoropoulos</span>, <span>Seung Hwan Ko</span>, <span>Yee Kan Koh</span>, <span>Junichiro Shiomi</span>, <span>Ronggui Yang</span></span>
+                </td></tr>
                 <tr class="program-social"><td><time datetime="18:00">18:00</time></td><td colspan="2">Photo</td></tr>
-                <tr class="program-social"><td><time datetime="18:30">18:30</time></td><td colspan="2">Reception</td></tr>
+                <tr class="program-social"><td><time datetime="18:30">18:30</time></td><td colspan="2">Reception at SNU Faculty Club <a class="program-detail-link" href="https://maps.app.goo.gl/3AchYYUAEadUh5398" target="_blank" rel="noopener noreferrer" aria-label="SNU Faculty Club on Google Maps">(link)</a></td></tr>
               </tbody>
             </table>
           </div>
@@ -105,18 +127,21 @@
               <thead><tr><th scope="col">Time</th><th scope="col">Speaker</th><th scope="col">Title</th></tr></thead>
               <tbody>
                 <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Gathering</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Yucan Peng <span class="chair-affiliation">(Peking University)</span></td></tr>
                 <tr class="program-plenary"><td><time datetime="09:10">09:10</time><span class="program-talk-type">Plenary lecture</span></td><td>Costas P. Grigoropoulos<span class="program-affiliation">University of California, Berkeley</span></td><td>Laser Processing and Tip-Based Probing of Nanomaterials</td></tr>
-                <tr class="program-invited"><td><time datetime="09:40">09:40</time></td><td>Junichiro Shiomi<span class="program-affiliation">The University of Tokyo</span></td><td>To be announced</td></tr>
+                <tr class="program-invited"><td><time datetime="09:40">09:40</time></td><td>Tadaaki Nagao<span class="program-affiliation">National Institute for Materials Science</span></td><td>Material and Device Optimizations for Wavelength-Selective Infrared Devices</td></tr>
                 <tr class="program-invited"><td><time datetime="10:00">10:00</time></td><td>Bong Jae Lee<span class="program-affiliation">KAIST</span></td><td>Near-Field and Zero-Gap Routes to High-Power-Density Thermophotovoltaics</td></tr>
                 <tr class="program-invited"><td><time datetime="10:20">10:20</time></td><td>Sunmi Shin<span class="program-affiliation">National University of Singapore</span></td><td>Interpreting Surface Phonon-Polaritonic Heat Transport Beyond Classical Definitions</td></tr>
                 <tr class="program-break"><td><time datetime="10:40">10:40</time></td><td colspan="2">Coffee break</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Bong Jae Lee <span class="chair-affiliation">(KAIST)</span></td></tr>
                 <tr class="program-invited"><td><time datetime="11:00">11:00</time></td><td>Koji Takahashi<span class="program-affiliation">Kyushu University</span></td><td>Three Phase Contact Line on Nanoscale Surface Roughness: Insights from a Novel Experimental Technique</td></tr>
-                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Junsuk Rho<span class="program-affiliation">POSTECH</span></td><td>All-day passive radiative cooling from advanced nanophotonic design to practical applications</td></tr>
-                <tr class="program-invited"><td><time datetime="11:40">11:40</time></td><td>Tadaaki Nagao<span class="program-affiliation">National Institute for Materials Science</span></td><td>Material and Device Optimizations for Wavelength-Selective Infrared Devices</td></tr>
-                <tr class="program-invited"><td><time datetime="12:00">12:00</time></td><td>Seong Hyuk Lee<span class="program-affiliation">Chung-Ang University</span></td><td>The Time-Invariant Nature of Ultrathin Liquid Films: Insights into Small-Scale Interfacial Evaporation</td></tr>
-                <tr class="program-break"><td><time datetime="12:20">12:20</time></td><td colspan="2">Lunch</td></tr>
+                <tr class="program-invited"><td><time datetime="11:20">11:20</time></td><td>Seong Hyuk Lee<span class="program-affiliation">Chung-Ang University</span></td><td>The Time-Invariant Nature of Ultrathin Liquid Films: Insights into Small-Scale Interfacial Evaporation</td></tr>
+                <tr class="program-invited"><td><time datetime="11:40">11:40</time></td><td>Masahiro Nomura<span class="program-affiliation">The University of Tokyo</span></td><td>Heat transfer engineering in designed graphite</td></tr>
+                <tr class="program-invited"><td><time datetime="12:00">12:00</time></td><td>Yee Kan Koh<span class="program-affiliation">National University of Singapore</span></td><td>Thermal conductivity mapping: twisted graphene, AgSbTe2-based thermoelectric materials and graphite electrodes</td></tr>
+                <tr class="program-break"><td><time datetime="12:20">12:20</time></td><td colspan="2">Lunch (lunch box)</td></tr>
+                <tr class="session-chair"><td>Session Chair</td><td colspan="2">Bin Xu <span class="chair-affiliation">(The University of Tokyo)</span></td></tr>
                 <tr class="program-invited"><td><time datetime="13:40">13:40</time></td><td>Qiye Zheng<span class="program-affiliation">The Hong Kong University of Science and Technology</span></td><td>Sublattice Distortion Controls Electron–Phonon and Anharmonic Thermal Transport in Low-Dimensional Semiconductors</td></tr>
-                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Ruoyu Dong<span class="program-affiliation">Beihang University</span></td><td>Decoding the Orientation Dynamics of Nanofillers in Polymer Networks for Tailoring Composite Thermal Conductivity</td></tr>
+                <tr class="program-invited"><td><time datetime="14:00">14:00</time></td><td>Ruoyu Dong<span class="program-affiliation">Beihang University</span></td><td>How Fillers Find Their Orientation, and Guide Heat Through Polymer Networks</td></tr>
                 <tr class="program-invited"><td><time datetime="14:20">14:20</time></td><td>Navaneetha K. Ravichandran<span class="program-affiliation">Indian Institute of Science</span></td><td>Heat flow in graphene: A choreography of elasticity, statistical fields and phonon scattering on the two-dimensional dance floor</td></tr>
                 <tr class="program-invited"><td><time datetime="14:40">14:40</time></td><td>Jae Hun Seol<span class="program-affiliation">Gwangju Institute of Science and Technology</span></td><td>Thickness-Dependent Phonon Hydrodynamics in Graphite</td></tr>
                 <tr class="program-social"><td><time datetime="15:30">15:30</time></td><td colspan="2">Excursion</td></tr>
@@ -137,7 +162,7 @@
               </colgroup>
               <thead><tr><th scope="col">Time</th><th scope="colgroup" colspan="2">Activity</th></tr></thead>
               <tbody>
-                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Panel discussion</td></tr>
+                <tr class="program-social"><td><time datetime="09:00">09:00</time></td><td colspan="2">Discussion</td></tr>
               </tbody>
             </table>
           </div>

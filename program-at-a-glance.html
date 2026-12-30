@@ -8,8 +8,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261013-2">
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261230-3">
+    <script src="assets/js/main.js?v=20261230-2" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -17,13 +17,13 @@
         <a class="brand" href="index.html" aria-label="A4 Workshop home">A4 Workshop</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
         <nav id="primary-navigation" class="primary-navigation" aria-label="Primary navigation">
-          <a href="https://a4workshop2027.org/2027/" target="_blank" rel="noopener noreferrer">Home</a>
-          <a href="index.html">About</a>
+          <a href="index.html">Home</a>
           <div class="nav-group active">
-            <a class="program-link active" href="program-at-a-glance.html">Program</a>
+            <a class="program-link" href="program.html">Program</a>
             <div id="program-submenu" class="program-submenu">
-              <a class="active" aria-current="page" href="program-at-a-glance.html">Program at a Glance</a>
               <a href="program.html">Full Program</a>
+              <a href="poster-session.html">Poster Session</a>
+              <a class="active" aria-current="page" href="program-at-a-glance.html">Program at a Glance</a>
             </div>
           </div>
           <a href="speakers.html">Speakers</a>
@@ -33,15 +33,30 @@
     </header>
     <main>
       <section class="page-hero"><div class="container"><h1>Program at a Glance</h1></div></section>
-      <nav class="anchor-navigation" aria-label="Program pages">
+      <nav class="anchor-navigation program-pages" aria-label="Program pages">
         <div class="container">
-          <a aria-current="page" href="program-at-a-glance.html">Program at a Glance</a>
           <a href="program.html">Full Program</a>
+          <a href="poster-session.html">Poster Session</a>
+          <a aria-current="page" href="program-at-a-glance.html">Program at a Glance</a>
         </div>
       </nav>
       <section class="content-section"><div class="container">
         <figure class="program-overview">
           <figcaption class="visually-hidden">Four-day workshop overview, arranged by morning, lunch, afternoon, and evening.</figcaption>
+          <div class="book-downloads">
+            <a class="book-download program-book-download" href="assets/pdf/A4_Workshop_Program_Book_2027.pdf" download="A4_Workshop_Program_Book_2027.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+              </svg>
+              Program Book Download
+            </a>
+            <a class="book-download abstract-book-download" href="assets/pdf/A4_Workshop_Abstract_Book_2027.pdf" download="A4_Workshop_Abstract_Book_2027.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path>
+              </svg>
+              Abstract Book Download
+            </a>
+          </div>
           <div class="program-overview-scroll" tabindex="0" role="region" aria-label="Program at a Glance schedule. Scroll horizontally to view all dates.">
             <table class="program-overview-table">
               <thead>
@@ -58,26 +73,33 @@
                   <th scope="rowgroup" rowspan="3">Morning</th>
                   <td class="schedule-empty" rowspan="3"></td>
                   <td>Opening</td>
-                  <td>Plenary</td>
+                  <td>Gathering</td>
                   <td rowspan="3">Discussion</td>
                 </tr>
                 <tr>
                   <td>Plenary</td>
-                  <td rowspan="2">Invited Talks</td>
+                  <td>Plenary</td>
                 </tr>
                 <tr>
+                  <td>Invited Talks</td>
                   <td>Invited Talks</td>
                 </tr>
                 <tr class="schedule-lunch">
                   <th scope="row">Lunch</th>
-                  <td colspan="4">Lunch Break</td>
+                  <td class="schedule-empty"></td>
+                  <td>Lunch Break</td>
+                  <td>Lunch Break</td>
+                  <td class="schedule-empty"></td>
                 </tr>
                 <tr>
-                  <th scope="rowgroup" rowspan="3">Afternoon</th>
-                  <td rowspan="3">Lab Tour</td>
+                  <th scope="rowgroup" rowspan="4">Afternoon</th>
+                  <td rowspan="4">Lab Tour</td>
                   <td>Invited Talks</td>
-                  <td rowspan="2">Invited Talks</td>
-                  <td class="schedule-empty" rowspan="3"></td>
+                  <td rowspan="3">Invited Talks</td>
+                  <td class="schedule-empty" rowspan="4"></td>
+                </tr>
+                <tr>
+                  <td>Elevator Pitch</td>
                 </tr>
                 <tr>
                   <td>Poster Session</td>

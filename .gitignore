@@ -6,6 +6,7 @@ http-server.log
 # Local source references and generated document artifacts
 reference/
 output/
+assets/pdf/*.pdf.local.js
 
 # Operating system files
 .DS_Store
